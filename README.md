@@ -2,7 +2,7 @@
 
 **271 openings posted in the last 14 days**, read straight from companies' own career pages (Greenhouse, Lever, Ashby, Workday and others). Updated every day.
 
-Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pamposhun.com), with a link to the company's own posting. Pamposhun can also fill in the company's application for you, only with your OK.
+Last updated: 14 Dec 2026. Each link opens the job on [Pamposhun](https://pamposhun.com), with a link to the company's own posting. Pamposhun can also fill in the company's application for you, only with your OK.
 
 > **Tired of filling in the same form again and again?** [Let Pamposhun apply to these jobs for you](https://pamposhun.com/auth/signup?utm_source=github&utm_medium=jobs_list): 5 free applications, no card needed. Nothing is sent without your OK.
 
@@ -48,18 +48,20 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 
 | Company | Role | Location | Posted |
 |---|---|---|---|
+| Amazon | [Sr Software Engineer, Amazon Now](https://pamposhun.com/jobs/sr-software-engineer-amazon-now-amazon-bengaluru-dd34a2a5-095d-4203-929e-adbab0a0f02b) | Bengaluru, Karnataka, India | 13 Dec |
+| Honeywell | [Software Engineer II](https://pamposhun.com/jobs/software-engineer-ii-honeywell-bengaluru-71f61652-2fc3-42c7-a210-23c275a594fe) | Bengaluru, Karnataka, India | 13 Dec |
 | Zensar | [AES - DE - FS - DOTNET Full-Stack Angular](https://pamposhun.com/jobs/aes-de-fs-dotnet-full-stack-angular-zensar-pune-302ecb06-8376-478b-b9f1-14b413fb1b19) | Pune, Maharashtra, India | 12 Dec |
+| Nokia | [Lead Software Developer](https://pamposhun.com/jobs/lead-software-developer-nokia-india-0626d177-fefa-4e7d-8397-66e72634134d) | India | 11 Dec |
 | Oracle | [Software Engineer, Platform](https://pamposhun.com/jobs/software-engineer-platform-oracle-india-2ccdc245-365c-47fe-a619-a810a986c8ab) | India | 11 Dec |
 | Oracle | [Senior Application Software Engineer](https://pamposhun.com/jobs/senior-application-software-engineer-oracle-hyderabad-00d08b90-f976-4fcc-b339-3b06507bd52e) | Hyderabad, Telangana, India | 11 Dec |
 | Oracle | [Senior Systems Software Engineer](https://pamposhun.com/jobs/senior-systems-software-engineer-oracle-bengaluru-c09f1dec-f962-4d35-ba80-73d55f8b813e) | Bengaluru, Karnataka, India | 11 Dec |
-| Nokia | [Lead Software Developer](https://pamposhun.com/jobs/lead-software-developer-nokia-india-0626d177-fefa-4e7d-8397-66e72634134d) | India | 11 Dec |
+| Kotak Mahindra Bank | [Software Developer Engineer 1_Digital Banking Kotak 811-Regional…](https://pamposhun.com/jobs/software-developer-engineer-1-digital-banking-kotak-811-regional-sales-bengaluru-fc415d7c-957d-43c7-a404-f5494ee57668) | Karnataka, India | 11 Dec |
 | Oracle | [Senior Software Engineer, Platform](https://pamposhun.com/jobs/senior-software-engineer-platform-oracle-india-58d7a712-732e-454c-9144-f6fca00ffbba) | India | 11 Dec |
 | JPMorgan Chase | [Sr Lead Software Engineer- Back-end Engineer - Chase UK](https://pamposhun.com/jobs/sr-lead-software-engineer-back-end-engineer-chase-uk-jpmorgan-chase-bengaluru-ef47678f-505c-4a5b-a246-7d8689c048db) | Bengaluru, Karnataka, India | 11 Dec |
-| JPMorgan Chase | [Software Engineer II - Java/DevOps](https://pamposhun.com/jobs/software-engineer-ii-java-devops-jpmorgan-chase-bengaluru-a209bfe0-6430-4b15-9524-1b9f9f526763) | Bengaluru, Karnataka, India | 11 Dec |
 | JPMorgan Chase | [Software Engineer III- React, Micro frontend, AWS and Java](https://pamposhun.com/jobs/software-engineer-iii-react-micro-frontend-aws-and-java-jpmorgan-chase-hyderabad-5ab6d223-7d7f-4ace-b5bf-0fd2fd541d24) | Hyderabad, Telangana, India | 11 Dec |
 | JPMorgan Chase | [Lead Software Engineer Java AWS Kafka](https://pamposhun.com/jobs/lead-software-engineer-java-aws-kafka-jpmorgan-chase-bengaluru-4e781066-2372-473b-9b77-6f5d161c9daf) | Bengaluru, Karnataka, India | 11 Dec |
+| JPMorgan Chase | [Lead Software Engineer - Java Fullstack, ReactJS](https://pamposhun.com/jobs/lead-software-engineer-java-fullstack-reactjs-jpmorgan-chase-mumbai-655b28c7-d8f6-4cd7-ae73-9696e99c707e) | Mumbai, Maharashtra, India | 11 Dec |
 | Zensar | [Sr Java Developer //6-9 Yrs // India](https://pamposhun.com/jobs/sr-java-developer-6-9-yrs-india-zensar-india-e55f3f50-84a4-4f53-bd00-41ee256abcaa) | India | 11 Dec |
-| Kotak Mahindra Bank | [Software Developer Engineer 1_Digital Banking Kotak 811-Regional…](https://pamposhun.com/jobs/software-developer-engineer-1-digital-banking-kotak-811-regional-sales-bengaluru-fc415d7c-957d-43c7-a404-f5494ee57668) | Karnataka, India | 11 Dec |
 | Snowflake | [Senior Software Engineer, Cortex Tools](https://pamposhun.com/jobs/senior-software-engineer-cortex-tools-snowflake-in-bangalore-mso-487c55af-dd21-4acc-b82c-d5e43a8dfb4e) | IN-Bangalore-MSO (remote) | 10 Dec |
 | ixigo | [Sr. Software Engineer (Voice AI)](https://pamposhun.com/jobs/sr-software-engineer-voice-ai-ixigo-gurugram-e494358f-cd6e-4527-8330-7e4efadc9140) | Gurugram, India | 10 Dec |
 | Druva | [Senior Staff Software Engineer (Distributed Filesystem)](https://pamposhun.com/jobs/senior-staff-software-engineer-distributed-filesystem-druva-pune-0ca3791b-e20a-4eda-b162-9f3a8d90d029) | Pune | 10 Dec |
@@ -67,6 +69,7 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Diebold Nixdorf | [Software Engineer (C#, .NET Core, React JS, Azure, Retail Domain)](https://pamposhun.com/jobs/software-engineer-c-net-core-react-js-azure-retail-domain-diebold-nixdorf-hydera-46baa910-476d-443d-9a0d-627350c324fe) | Hyderabad, Telangana, India | 10 Dec |
 | Mastercard | [Senior Software Engineer](https://pamposhun.com/jobs/senior-software-engineer-mastercard-pune-e7df9332-bb4a-473b-ae26-9e753ccc37b8) | Pune, India | 10 Dec |
 | PayPal | [Manager, Software Engineering](https://pamposhun.com/jobs/manager-software-engineering-paypal-bangalore-8c8b35fd-4952-4bcc-a3c9-23cc2dd6e349) | Bangalore, Karnataka, India | 10 Dec |
+| Argano | [Senior Technical Consultant-Java Fullstack](https://pamposhun.com/jobs/senior-technical-consultant-java-fullstack-argano-hyderabad-9d4d3a2f-f43b-4493-959d-9a83171d1b1e) | Hyderabad, Telangana, India | 10 Dec |
 | Zensar | [Dotnet Full Stack Lead](https://pamposhun.com/jobs/dotnet-full-stack-lead-zensar-india-5f7bbb03-21e1-4d5a-b68a-d655249d2c53) | India | 10 Dec |
 | Zensar | [Java Full Stack](https://pamposhun.com/jobs/java-full-stack-zensar-pune-ca860182-7700-4133-87c4-0dd9c4f0ca6f) | Pune, Maharashtra, India | 10 Dec |
 | American Express | [Dir-Software Engineering](https://pamposhun.com/jobs/dir-software-engineering-american-express-bengaluru-20f9e88f-48dd-4fb1-816d-3315a29e447e) | Bengaluru, KA, India | 10 Dec |
@@ -74,7 +77,6 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | BrowserStack | [Senior SDE - Customer Engineering / Automation Testing - Selenium /…](https://pamposhun.com/jobs/senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-b31002fd-8c0c-4f40-8430-a6a449d12abe) | Remote (India) | 10 Dec |
 | Barclays | [Senior Java Developer](https://pamposhun.com/jobs/senior-java-developer-barclays-chennai-3adb0b1c-7c4b-4b16-a2e9-0cb98cae1ddc) | Chennai, DLF IT Park | 10 Dec |
 | Barclays | [Synthetics Senior Java Developer](https://pamposhun.com/jobs/synthetics-senior-java-developer-barclays-pune-8fcfed55-4e94-455b-9189-e30d34215b60) | Pune, Gera Commerzone SEZ | 10 Dec |
-| Argano | [Senior Technical Consultant-Java Fullstack](https://pamposhun.com/jobs/senior-technical-consultant-java-fullstack-argano-hyderabad-9d4d3a2f-f43b-4493-959d-9a83171d1b1e) | Hyderabad, Telangana, India | 10 Dec |
 | Parexel | [Software Engineer II](https://pamposhun.com/jobs/software-engineer-ii-parexel-india-noida-131db74f-1309-4d06-a523-2b58fbf3206d) | India-Noida | 10 Dec |
 | MSD | [Specialist, Software Engineering (FinOps)](https://pamposhun.com/jobs/specialist-software-engineering-finops-msd-ind-telangana-hyderabad-hitec-city-ra-ae649c7f-d4ca-4927-91a2-bfe5f885202f) | IND - Telangana - Hyderabad (Hitec… | 10 Dec |
 | MSD | [Specialist Software Engineering, Full-Stack](https://pamposhun.com/jobs/specialist-software-engineering-full-stack-msd-ind-telangana-hyderabad-hitec-cit-45f05c63-c376-4417-aca8-b56769acbdeb) | IND - Telangana - Hyderabad (Hitec… | 10 Dec |
@@ -87,6 +89,7 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Medtronic | [Software Engineering Manager](https://pamposhun.com/jobs/software-engineering-manager-medtronic-nanakramguda-9ed9ba30-076d-47b0-a3e0-36cc6012cb96) | Nanakramguda, Hyderabad, India | 09 Dec |
 | Trimble | [Lead Software Engineer - Fullstack Dotnet](https://pamposhun.com/jobs/lead-software-engineer-fullstack-dotnet-trimble-india-chennai-a4638eb7-7809-48ee-9ff1-f55da8b64c02) | India - Chennai | 09 Dec |
 | Caterpillar | [Software Engineer- Digital CX](https://pamposhun.com/jobs/software-engineer-digital-cx-caterpillar-chennai-1fd7d498-5089-4913-aedc-ee3a76cc0cdc) | Chennai, Tamil Nadu | 09 Dec |
+| JLL | [Senior Manager, Software Engineering](https://pamposhun.com/jobs/senior-manager-software-engineering-jll-bengaluru-75268cbd-98cf-4abf-b1d9-c2b20768499b) | Bengaluru, KA | 09 Dec |
 | Chevron | [Integration Software Engineer](https://pamposhun.com/jobs/integration-software-engineer-chevron-bengaluru-97ebdf7c-8aa4-4288-8b55-9f4ee312bcb0) | Bengaluru, Karnataka, India | 09 Dec |
 | FIS | [Backend Developer (Python) with XML and DOM](https://pamposhun.com/jobs/backend-developer-python-with-xml-and-dom-fis-ind-pune-fl7-3459a315-9542-4f84-867f-72d7ea2ed07e) | Ind Pune Fl7 | 09 Dec |
 | Fiserv | [SDE](https://pamposhun.com/jobs/sde-fiserv-bengaluru-gs-4388a731-4684-440a-afc8-4ee8d3b38ffb) | Bengaluru - GS, India | 09 Dec |
@@ -94,7 +97,6 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Equinix | [Senior Software Engineer - ServiceNow Platform (ITSM/CSM)](https://pamposhun.com/jobs/senior-software-engineer-servicenow-platform-itsm-csm-equinix-bangalore-office-b-d161f658-b7ad-403b-a4b3-05723b6acf26) | Bangalore Office BLS2 | 09 Dec |
 | Thomson Reuters | [Software Engineer](https://pamposhun.com/jobs/software-engineer-thomson-reuters-india-bengaluru-karnataka-e784728c-dd9d-47ba-ae22-c0a6da8c23c8) | India Bengaluru Karnataka | 09 Dec |
 | GSK | [Senior Principal Cloud Foundations Engineer – Full Stack](https://pamposhun.com/jobs/senior-principal-cloud-foundations-engineer-full-stack-gsk-hyderabad-wework-kris-fb146dbb-79cb-4097-9a74-e78b9573f06a) | Hyderabad Wework Krishe Emerald | 09 Dec |
-| JLL | [Senior Manager, Software Engineering](https://pamposhun.com/jobs/senior-manager-software-engineering-jll-bengaluru-75268cbd-98cf-4abf-b1d9-c2b20768499b) | Bengaluru, KA | 09 Dec |
 | Citi | [Application Developer - Java Angular](https://pamposhun.com/jobs/application-developer-java-angular-citi-pune-maharashtra-india-f0c8e2c1-0d63-4fbb-b810-5c7a17f4a29d) | Pune Maharashtra India | 09 Dec |
 | Citi | [Data Analytics-AI-Python-Assistant Vice President](https://pamposhun.com/jobs/data-analytics-ai-python-assistant-vice-president-citi-gurugram-haryana-india-7dd93698-aeab-494c-a691-24f9fc3e0792) | Gurugram Haryana India | 09 Dec |
 | Citi | [Java Fullstack Developer](https://pamposhun.com/jobs/java-fullstack-developer-citi-pune-maharashtra-india-0f977d78-2079-4122-ba14-99e9e58215fa) | Pune Maharashtra India | 09 Dec |
@@ -106,21 +108,18 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Gartner | [Software Engineer (Workday- XML, XSLT, Custom Reports, EIB, Studio,…](https://pamposhun.com/jobs/software-engineer-workday-xml-xslt-custom-reports-eib-studio-peci-or-picof-reqd-8a8e9766-9de8-4e75-b0e0-03c637589265) | Gurgaon | 09 Dec |
 | Accenture | [AI Native Software Engineer](https://pamposhun.com/jobs/ai-native-software-engineer-accenture-gurugram-782e5e8a-8e67-4706-83ed-bb778e1ef3b8) | Gurugram | 09 Dec |
 | Accenture | [LLM Full Stack Engineer](https://pamposhun.com/jobs/llm-full-stack-engineer-accenture-pune-376b204a-85cd-43ee-962c-b27abf16bdc0) | Pune | 09 Dec |
-| Accenture | [Custom Software Engineering Lead](https://pamposhun.com/jobs/custom-software-engineering-lead-accenture-pune-2b45252b-fd19-4c18-bd45-af959d53c865) | Pune | 09 Dec |
-| Accenture | [Custom Software Engineer](https://pamposhun.com/jobs/custom-software-engineer-accenture-noida-b755d068-2abf-481b-a514-3e00da5beb12) | Noida | 09 Dec |
 
 ## Data, AI and machine learning
 
 | Company | Role | Location | Posted |
 |---|---|---|---|
+| Zensar | [Context AI Engineer](https://pamposhun.com/jobs/context-ai-engineer-zensar-india-e15ef9e9-cc78-44dd-9af2-1a493e7ff0f0) | India | 13 Dec |
 | Amazon | [Business Analyst Support, IES Titan](https://pamposhun.com/jobs/business-analyst-support-ies-titan-amazon-bengaluru-d0ca072a-6376-4375-9778-7d42f114a18e) | Bengaluru, Karnataka, India | 12 Dec |
 | Databricks | [Evergreen - AI Engineer, AI FDE](https://pamposhun.com/jobs/evergreen-ai-engineer-ai-fde-databricks-bengaluru-a6b45ca0-a358-4d84-afb7-117813ef139f) | Bengaluru, India | 11 Dec |
 | Databricks | [Evergreen - AI Engineer, AI FDE](https://pamposhun.com/jobs/evergreen-ai-engineer-ai-fde-databricks-mumbai-8555279b-7396-4e39-9130-b64e2bf47604) | Mumbai, India | 11 Dec |
 | EXL | [Business Analyst (IC)](https://pamposhun.com/jobs/business-analyst-ic-exl-gurugram-8a981c77-c2b2-4c00-bea3-b2dff84c8ef4) | Gurugram, Haryana, India | 11 Dec |
-| EXL | [Data Engineer](https://pamposhun.com/jobs/data-engineer-exl-gurugram-bcc44441-64b7-4e96-9c58-c6fa1ac61157) | Gurugram, Haryana, India | 11 Dec |
 | American Express | [Analyst-Data Science](https://pamposhun.com/jobs/analyst-data-science-american-express-gurugram-fb0c532b-b8a2-43ab-a149-136991260de9) | Gurugram, HR, India | 11 Dec |
 | American Express | [Senior Analyst-Data Science](https://pamposhun.com/jobs/senior-analyst-data-science-american-express-gurugram-da3bf788-d0ca-4991-b433-eb140a7c199b) | Gurugram, HR, India | 11 Dec |
-| JPMorgan Chase | [Data Engineer III](https://pamposhun.com/jobs/data-engineer-iii-jpmorgan-chase-bengaluru-d9679f78-4cd8-41f8-a82d-adc5f0ae6eff) | Bengaluru, Karnataka, India | 11 Dec |
 | Zensar | [DE&A - AIML - Data Science - Conventional AI - Search](https://pamposhun.com/jobs/de-a-aiml-data-science-conventional-ai-search-zensar-pune-6d19479c-6335-4b48-881f-a1f33ca6cb56) | Pune, Maharashtra, India | 11 Dec |
 | Nasdaq | [Senior Data Engineer, Risk Technology](https://pamposhun.com/jobs/senior-data-engineer-risk-technology-nasdaq-bangalore-c5776d46-40cc-49b2-a20d-2f537eb00756) | Bangalore | 10 Dec |
 | Paytm | [Business Analyst / Bangalore / Paytm Money](https://pamposhun.com/jobs/business-analyst-bangalore-paytm-money-paytm-bangalore-9a331fc5-b2f4-440d-a606-bf7872856895) | Bangalore, Karnataka | 10 Dec |
@@ -129,15 +128,14 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Pfizer | [Associate, Associate Data Manager, Clinical Data Sciences](https://pamposhun.com/jobs/associate-associate-data-manager-clinical-data-sciences-pfizer-india-chennai-76fc1726-030c-4c4c-80ab-7c0f0f61bb59) | India - Chennai | 10 Dec |
 | Boeing | [Associate AI/ML Engineer – Generative AI](https://pamposhun.com/jobs/associate-ai-ml-engineer-generative-ai-boeing-ind-bangalore-46bf611f-3618-4bc5-a74f-41fe8435376c) | IND - Bangalore, India | 10 Dec |
 | Pfizer | [Manager, Clinical Data Scientist, Clinical Data Sciences](https://pamposhun.com/jobs/manager-clinical-data-scientist-clinical-data-sciences-pfizer-india-chennai-f261a48e-be4f-4772-a006-e5470bac2881) | India - Chennai | 10 Dec |
+| Barclays | [Data Engineer - B4](https://pamposhun.com/jobs/data-engineer-b4-barclays-pune-eb3a59f5-e553-4ec2-b6e2-d12f77d5501a) | Pune, Gera Commerzone SEZ | 10 Dec |
 | Amazon | [Applied Scientist I, Amazon Supply Chain Services](https://pamposhun.com/jobs/applied-scientist-i-amazon-supply-chain-services-amazon-gurugram-189f70b6-bf5c-49ee-9652-6fa2c1af4540) | Gurugram, Haryana, India | 10 Dec |
 | Amazon | [Data Engineer, Amazon Ads Sales Analytics (DIGI)](https://pamposhun.com/jobs/data-engineer-amazon-ads-sales-analytics-digi-amazon-bengaluru-46f35395-0e37-4616-8829-e762fa0f6342) | Bengaluru, Karnataka, India | 10 Dec |
 | American Express | [AI Engineer II](https://pamposhun.com/jobs/ai-engineer-ii-american-express-bengaluru-d85e3955-0a7f-403e-b818-d2fdfcac1f2d) | Bengaluru, KA, India | 10 Dec |
 | American Express | [Sr AI Engineer I](https://pamposhun.com/jobs/sr-ai-engineer-i-american-express-bengaluru-b81f4c38-3091-47e6-a46e-fae6f0375439) | Bengaluru, KA, India | 10 Dec |
 | MSD | [Specialist, AI Engineering](https://pamposhun.com/jobs/specialist-ai-engineering-msd-ind-telangana-hyderabad-hitec-city-raidurg-38de4aff-6dd8-408d-97d9-076aafe2fbcc) | IND - Telangana - Hyderabad (Hitec… | 10 Dec |
 | Barclays | [Large Holdings Business Analyst](https://pamposhun.com/jobs/large-holdings-business-analyst-barclays-pune-a19f8450-9722-40da-9aff-e9e92230edd5) | Pune, Gera Commerzone SEZ | 10 Dec |
-| Barclays | [Data Engineer - B4](https://pamposhun.com/jobs/data-engineer-b4-barclays-pune-eb3a59f5-e553-4ec2-b6e2-d12f77d5501a) | Pune, Gera Commerzone SEZ | 10 Dec |
 | InMobi | [Group Product Manager – Ads Intelligence Platform (ML)](https://pamposhun.com/jobs/group-product-manager-ads-intelligence-platform-ml-inmobi-bengaluru-a133cf98-d164-4680-bdce-9e2433fbbe69) | Bengaluru | 09 Dec |
-| Zensar | [DE&A - Core - Advanced Data Engineering - Data Testing](https://pamposhun.com/jobs/de-a-core-advanced-data-engineering-data-testing-zensar-bangalore-897cdb98-146d-46ea-b79d-011cc7b663c2) | Bangalore, Karnataka, India | 09 Dec |
 | Mastercard | [Data Engineer II](https://pamposhun.com/jobs/data-engineer-ii-mastercard-pune-bced512c-b3bc-4000-b965-15210b261179) | Pune, India | 09 Dec |
 | FIS | [Technical Business Analyst with Capital Market Domain](https://pamposhun.com/jobs/technical-business-analyst-with-capital-market-domain-fis-ind-pune-fl7-058c7088-db10-4496-a524-a3de0f469518) | Ind Pune Fl7 | 09 Dec |
 | SBI Card | [Assistant Vice President - Data Scientist](https://pamposhun.com/jobs/assistant-vice-president-data-scientist-sbi-card-gurugram-22a6ee35-c285-4cb7-a701-31a818b80578) | Gurugram, India | 09 Dec |
@@ -173,6 +171,8 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Thomson Reuters | [Manager, Data Engineering](https://pamposhun.com/jobs/manager-data-engineering-thomson-reuters-india-hyderabad-telangana-8f9e2de0-7d85-4076-9cde-d7d9a6499e3d) | India Hyderabad Telangana | 07 Dec |
 | MSD | [Senior Specialist, Next flow and Agentic AI Engineer](https://pamposhun.com/jobs/senior-specialist-next-flow-and-agentic-ai-engineer-msd-ind-telangana-hyderabad-b0174c51-1627-4050-b610-d4df7982a043) | IND - Telangana - Hyderabad (Hitec… | 07 Dec |
 | Ecolab | [Lead AI Engineer](https://pamposhun.com/jobs/lead-ai-engineer-ecolab-ind-karnataka-bangalore-edc-b6793060-7f68-467b-81f2-d830a2831b11) | IND - Karnataka - Bangalore - EDC | 07 Dec |
+| Novartis | [Principal Clinical Data Scientist](https://pamposhun.com/jobs/principal-clinical-data-scientist-novartis-hyderabad-office-f6dc1c17-f512-4abf-a3ea-e3c0e8d32888) | Hyderabad (Office) | 07 Dec |
+| Deutsche Bank | [Data Engineer, AVP](https://pamposhun.com/jobs/data-engineer-avp-deutsche-bank-bangalore-velankani-isc-4a8344a6-2faf-4923-8cf1-3a252b49d9ea) | Bangalore Velankani ISC | 07 Dec |
 
 ## DevOps, cloud, QA and security
 
@@ -187,16 +187,15 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Glance | [SDET II (Japan Market)](https://pamposhun.com/jobs/sdet-ii-japan-market-glance-bangalore-28021524-8b64-4305-9fcd-f862d6652c6c) | Bangalore, Karnataka, India | 11 Dec |
 | Okta | [Staff Data Platform Engineer](https://pamposhun.com/jobs/staff-data-platform-engineer-okta-bengaluru-60946032-ace2-4cf4-b117-1e630120b2d3) | Bengaluru | 11 Dec |
 | Freshworks | [Detection Security Manager](https://pamposhun.com/jobs/detection-security-manager-freshworks-chennai-bd2b5c82-7b01-4e43-a351-bb463df14135) | Chennai, India | 11 Dec |
-| EXL | [Test Engineer (IC)](https://pamposhun.com/jobs/test-engineer-ic-exl-uttar-pradesh-91004c5d-41b8-443a-89c5-01de8cf811b4) | Uttar Pradesh, India | 11 Dec |
+| Emerson | [E&I Quality Engineer / Sr Engineer](https://pamposhun.com/jobs/e-i-quality-engineer-sr-engineer-emerson-pune-53452ba3-8b3c-4cc0-9e12-2da0ccfeb311) | Pune, Maharashtra, India | 11 Dec |
+| American Express | [Analyst - Quality Assurance](https://pamposhun.com/jobs/analyst-quality-assurance-american-express-gurugram-8c7c3f92-3c21-4095-8593-3f4e44bf0542) | Gurugram, HR, India | 11 Dec |
 | EXL | [Test Engineer (IC)](https://pamposhun.com/jobs/test-engineer-ic-exl-noida-52879113-9169-45a2-8c4a-f87fbf1b0acf) | Noida, Uttar Pradesh, India | 11 Dec |
+| EXL | [Test Engineer (IC)](https://pamposhun.com/jobs/test-engineer-ic-exl-uttar-pradesh-91004c5d-41b8-443a-89c5-01de8cf811b4) | Uttar Pradesh, India | 11 Dec |
 | Adani | [Deputy Manager - Quality Assurance & Control](https://pamposhun.com/jobs/deputy-manager-quality-assurance-control-adani-ahmedabad-957477f8-89b9-4060-bb1d-dfe5fbc7154f) | Ahmedabad, Gujarat, India | 11 Dec |
 | Adani | [Quality Engineer](https://pamposhun.com/jobs/quality-engineer-adani-india-1b4e1ff3-1fb0-4d07-9ab2-3f4a7a0e493a) | India | 11 Dec |
 | Amazon | [Sr. Technical Program Manager, Denied Party Screening, AWS…](https://pamposhun.com/jobs/sr-technical-program-manager-denied-party-screening-aws-compliance-security-assu-b937a001-0ec8-448d-ac06-ef31c025ec8e) | Bengaluru, Karnataka, India | 11 Dec |
-| Emerson | [E&I Quality Engineer / Sr Engineer](https://pamposhun.com/jobs/e-i-quality-engineer-sr-engineer-emerson-pune-53452ba3-8b3c-4cc0-9e12-2da0ccfeb311) | Pune, Maharashtra, India | 11 Dec |
-| American Express | [Analyst - Quality Assurance](https://pamposhun.com/jobs/analyst-quality-assurance-american-express-gurugram-8c7c3f92-3c21-4095-8593-3f4e44bf0542) | Gurugram, HR, India | 11 Dec |
 | Amazon | [Senior Product Manager - Technical, World Wide Operations Security…](https://pamposhun.com/jobs/senior-product-manager-technical-world-wide-operations-security-tech-wwos-tech-a-eac4842b-b9c7-4347-b793-ce3ab03436ee) | Bengaluru, Karnataka, India | 11 Dec |
 | Zensar | [Golang + Devops](https://pamposhun.com/jobs/golang-devops-zensar-bangalore-aa948143-092d-4b4c-ade8-61b8b6b475dd) | Bangalore, Karnataka, India | 11 Dec |
-| Zensar | [SRE - Azure DevOps](https://pamposhun.com/jobs/sre-azure-devops-zensar-pune-02cfecca-584f-42a9-bec4-57193822d6bc) | Pune, Maharashtra, India | 11 Dec |
 | Zensar | [Guidewire CC QA](https://pamposhun.com/jobs/guidewire-cc-qa-zensar-india-47e41e9f-8fe6-4449-b109-d0f4621c08d2) | India | 11 Dec |
 | KPMG Global Services | [Manager -Security Architect, Cyber Architecture and Engineering](https://pamposhun.com/jobs/manager-security-architect-cyber-architecture-and-engineering-kpmg-global-servic-7e336ca7-2f6d-429f-951f-4150662d5790) | Bangalore, Karnataka, India | 10 Dec |
 | EXL | [DevOps - Specialist](https://pamposhun.com/jobs/devops-specialist-exl-gurugram-19b8c504-f1b5-48df-84e5-4fd7561f2b85) | Gurugram, Haryana, India | 10 Dec |
@@ -209,11 +208,12 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 | Thomson Reuters | [Senior Site Reliability Engineer](https://pamposhun.com/jobs/senior-site-reliability-engineer-thomson-reuters-india-bengaluru-karnataka-f464b60d-99c6-4af7-bbd2-9cc2071de8e3) | India Bengaluru Karnataka | 10 Dec |
 | GSK | [Senior Principal - Platform Engineer LAN](https://pamposhun.com/jobs/senior-principal-platform-engineer-lan-gsk-hyderabad-wework-krishe-emerald-4c628376-ebc7-4ad3-b673-303221e83c59) | Hyderabad Wework Krishe Emerald | 10 Dec |
 | GSK | [Associate Director, Product Owner - Corporate Security](https://pamposhun.com/jobs/associate-director-product-owner-corporate-security-gsk-hyderabad-wework-krishe-8fdb09f8-7940-4299-b732-157225ae66b9) | Hyderabad Wework Krishe Emerald | 10 Dec |
+| Barclays | [Advanced Product Security Senior Tester](https://pamposhun.com/jobs/advanced-product-security-senior-tester-barclays-pune-6cf15cad-7945-4284-a33f-bce3a01327e0) | Pune, Gera Commerzone SEZ | 10 Dec |
 | Zensar | [SRE & POS Lead - Offshore](https://pamposhun.com/jobs/sre-pos-lead-offshore-zensar-bangalore-de2150c1-87a4-4352-84c2-cde7d98388a4) | Bangalore, Karnataka, India | 10 Dec |
+| Zensar | [Cloud DevOps-Operations Support-Azure](https://pamposhun.com/jobs/cloud-devops-operations-support-azure-zensar-bengaluru-south-376256b9-ac33-492e-a109-aab619c3c771) | Bengaluru South, Karnataka, India | 10 Dec |
 | Nokia | [Test Engineer, Automation](https://pamposhun.com/jobs/test-engineer-automation-nokia-india-123dd819-b62a-4857-9639-f85611dfa37e) | India | 10 Dec |
 | BrowserStack | [Lead Engineer - Customer Engineering / Automation Testing - Selenium…](https://pamposhun.com/jobs/lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sa-0a94f5d4-e65a-4bca-bc11-84f2f25037ad) | Remote (India) | 10 Dec |
 | Barclays | [Senior Synthetics QA Automation developer](https://pamposhun.com/jobs/senior-synthetics-qa-automation-developer-barclays-pune-9d5b0800-0225-4c00-9dcd-fdb6f17158f2) | Pune, Gera Commerzone SEZ | 10 Dec |
-| Barclays | [Advanced Product Security Senior Tester](https://pamposhun.com/jobs/advanced-product-security-senior-tester-barclays-pune-6cf15cad-7945-4284-a33f-bce3a01327e0) | Pune, Gera Commerzone SEZ | 10 Dec |
 | Okta | [Principal Data Platform Engineer](https://pamposhun.com/jobs/principal-data-platform-engineer-okta-bengaluru-7756c520-956b-4708-a047-1923f6a40604) | Bengaluru | 09 Dec |
 | Avery Dennison | [Plant Quality Engineer](https://pamposhun.com/jobs/plant-quality-engineer-avery-dennison-pune-6d855b62-d429-49d6-b576-b7f013620212) | Pune, Maharashtra, India | 09 Dec |
 | GitLab | [Quality Assurance Engineer](https://pamposhun.com/jobs/quality-assurance-engineer-gitlab-bangalore-f18f486a-0fdc-47df-a409-e1daef0c5884) | Bangalore, India | 09 Dec |
@@ -243,17 +243,17 @@ Last updated: 13 Dec 2026. Each link opens the job on [Pamposhun](https://pampos
 
 | Company | Role | Location | Posted |
 |---|---|---|---|
-| Kotak Mahindra Bank | [Product Manager_Vishwas_0408_1288_1036362](https://pamposhun.com/jobs/product-manager-vishwas-0408-1288-1036362-kotak-mahindra-bank-mumbai-5ac6b42a-31d5-4b01-9c0c-79911a59b8a1) | Mumbai, Maharashtra, India | 12 Dec |
 | Kotak Mahindra Bank | [Principal Product Manager-Tech & Data Intelligence_Digital…](https://pamposhun.com/jobs/principal-product-manager-tech-data-intelligence-digital-banking-0819-1288-10288-bb319ac8-7537-432e-be4b-2f52d0a32524) | Mumbai, Maharashtra, India | 12 Dec |
+| Kotak Mahindra Bank | [Product Manager_Vishwas_0408_1288_1036362](https://pamposhun.com/jobs/product-manager-vishwas-0408-1288-1036362-kotak-mahindra-bank-mumbai-5ac6b42a-31d5-4b01-9c0c-79911a59b8a1) | Mumbai, Maharashtra, India | 12 Dec |
 | Swiggy | [Engineering Manager (Data Platform)](https://pamposhun.com/jobs/engineering-manager-data-platform-swiggy-bengaluru-117bfc00-9393-4ae3-90f2-8fdf37bf2b55) | Bengaluru, KA, India | 11 Dec |
 | Toast | [Senior Product Manager, New Ventures](https://pamposhun.com/jobs/senior-product-manager-new-ventures-toast-bengaluru-884ad0f0-73f2-4306-92dc-11f7b4345b09) | Bengaluru | 11 Dec |
 | Bureau | [Product Manager (RASP)](https://pamposhun.com/jobs/product-manager-rasp-bureau-bangalore-bf692916-53a0-4edf-b95b-75231f1a9d1c) | Bangalore | 11 Dec |
 | Honeywell | [Sr Engineering Manager](https://pamposhun.com/jobs/sr-engineering-manager-honeywell-pune-c4e5e036-6211-42a1-9429-b531d8710421) | Pune, Maharashtra, India | 11 Dec |
+| Kotak Mahindra Bank | [Product Manager_Construction Equipment (CE)-Retail-Product…](https://pamposhun.com/jobs/product-manager-construction-equipment-ce-retail-product-manager-mumbai-kotak-ma-7d16082e-04d1-4574-9e65-0bdffc631b45) | Mumbai, Maharashtra, India | 11 Dec |
 | Amazon | [Reliability and Maintenance Engineering Manager](https://pamposhun.com/jobs/reliability-and-maintenance-engineering-manager-amazon-bengaluru-e8f14971-1b47-413b-ae99-73d690eda8b3) | Bengaluru, Karnataka, India | 11 Dec |
 | Amazon | [Sr. Product Manager Tech, WW Vendor Experience](https://pamposhun.com/jobs/sr-product-manager-tech-ww-vendor-experience-amazon-bengaluru-f9e599f6-2b2e-4769-a0ac-fc413b1d1dae) | Bengaluru, Karnataka, India | 11 Dec |
 | Amazon | [Product Manager II, Rapid Local Fulfillment](https://pamposhun.com/jobs/product-manager-ii-rapid-local-fulfillment-amazon-bengaluru-260c51a8-7468-4059-8035-29ece7caa42d) | Bengaluru, Karnataka, India | 11 Dec |
 | Amazon | [Sr. Product Manager - Tech, NCRC](https://pamposhun.com/jobs/sr-product-manager-tech-ncrc-amazon-bengaluru-04495f9e-5699-4b8f-a23a-99673191458d) | Bengaluru, Karnataka, India | 11 Dec |
-| Kotak Mahindra Bank | [Product Manager_Construction Equipment (CE)-Retail-Product…](https://pamposhun.com/jobs/product-manager-construction-equipment-ce-retail-product-manager-mumbai-kotak-ma-7d16082e-04d1-4574-9e65-0bdffc631b45) | Mumbai, Maharashtra, India | 11 Dec |
 | Meesho | [Product Manager II - Voice AI](https://pamposhun.com/jobs/product-manager-ii-voice-ai-meesho-bangalore-dfc6e9df-ad00-4621-873a-2cff8a756baf) | Bangalore, Karnataka | 10 Dec |
 | Caterpillar | [Engineering Manager - Virtualization and Bus Simulation](https://pamposhun.com/jobs/engineering-manager-virtualization-and-bus-simulation-caterpillar-chennai-ec35a6c2-f4a9-4ff1-904f-f3be45a43dff) | Chennai, Tamil Nadu | 10 Dec |
 | Trimble | [Group Product Manager](https://pamposhun.com/jobs/group-product-manager-trimble-india-chennai-1e1820c8-9dd0-4c84-be20-344c69e2ec4d) | India - Chennai | 10 Dec |
